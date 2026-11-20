@@ -1,0 +1,40 @@
+[
+  {
+    "name": "iPhone-16-Pro-Max",
+    "width": 440,
+    "height": 956,
+    "metrics": {
+      "boxWidth": 402,
+      "gridTemplateColumns": "360px",
+      "padding": "24px 20px",
+      "h3Width": 360,
+      "h3Height": 57,
+      "formWidth": 360,
+      "btnWidth": 322,
+      "btnHeight": 49,
+      "footerPaddingBottom": "36px",
+      "footerBottomHeight": 121
+    },
+    "screenshotPath": "/Users/krishanlakhotia/Desktop/WORK/IndieCare-Antigravity-Starter-Pack/screenshots/footer_verifications/footer-iphone-16-pro-max.png",
+    "viewScreenshotPath": "/Users/krishanlakhotia/Desktop/WORK/IndieCare-Antigravity-Starter-Pack/screenshots/footer_verifications/view-iphone-16-pro-max.png"
+  },
+  {
+    "name": "iPhone-12-13-14",
+    "width": 390,
+    "height": 844,
+    "metrics": {
+      "boxWidth": 352,
+      "gridTemplateColumns": "310px",
+      "padding": "24px 20px",
+      "h3Width": 310,
+      "h3Height": 57,
+      "formWidth": 310,
+      "btnWidth": 272,
+      "btnHeight": 49,
+      "footerPaddingBottom": "36px",
+      "footerBottomHeight": 141
+    },
+    "screenshotPath": "/Users/krishanlakhotia/Desktop/WORK/IndieCare-Antigravity-Starter-Pack/screenshots/footer_verifications/footer-iphone-12-13-14.png",
+    "viewScreenshotPath": "/Users/krishanlakhotia/Desktop/WORK/IndieCare-Antigravity-Starter-Pack/screenshots/footer_verifications/view-iphone-12-13-14.png"
+  }
+]

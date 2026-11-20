@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Homepage: The Need Redesign Frame & Badge",
+    "status": "PASS",
+    "file": "/Users/krishanlakhotia/Desktop/WORK/IndieCare-Antigravity-Starter-Pack/screenshots/component_verifications/01-homepage-the-need.png"
+  },
+  {
+    "name": "Homepage: Hero Video Card (24s Action Loop)",
+    "status": "PASS",
+    "file": "/Users/krishanlakhotia/Desktop/WORK/IndieCare-Antigravity-Starter-Pack/screenshots/component_verifications/02-homepage-hero-video.png"
+  },
+  {
+    "name": "Homepage: Story Modal (41.5s Explainer Film)",
+    "status": "PASS",
+    "file": "/Users/krishanlakhotia/Desktop/WORK/IndieCare-Antigravity-Starter-Pack/screenshots/component_verifications/03-homepage-story-modal.png"
+  },
+  {
+    "name": "Service Detail: Stacked Hero Buttons & Breadcrumbs",
+    "status": "PASS",
+    "file": "/Users/krishanlakhotia/Desktop/WORK/IndieCare-Antigravity-Starter-Pack/screenshots/component_verifications/04-service-enumeration-hero.png"
+  },
+  {
+    "name": "Stakeholder Detail: Stacked Hero CTAs",
+    "status": "PASS",
+    "file": "/Users/krishanlakhotia/Desktop/WORK/IndieCare-Antigravity-Starter-Pack/screenshots/component_verifications/05-stakeholder-gov-hero.png"
+  },
+  {
+    "name": "Stray Dog Blog: Horizontal Scrollable Filter Rail",
+    "status": "PASS",
+    "file": "/Users/krishanlakhotia/Desktop/WORK/IndieCare-Antigravity-Starter-Pack/screenshots/component_verifications/06-blog-filter-rail.png"
+  },
+  {
+    "name": "Media Hub: Marathi Regional Press Badges",
+    "status": "PASS",
+    "file": "/Users/krishanlakhotia/Desktop/WORK/IndieCare-Antigravity-Starter-Pack/screenshots/component_verifications/07-media-press-badges.png"
+  },
+  {
+    "name": "About Us: Leadership Team Bio Dialog Modal",
+    "status": "PASS",
+    "file": "/Users/krishanlakhotia/Desktop/WORK/IndieCare-Antigravity-Starter-Pack/screenshots/component_verifications/08-about-us-bio-modal.png"
+  },
+  {
+    "name": "All Services: Uncropped Device Frame Mockup",
+    "status": "PASS",
+    "file": "/Users/krishanlakhotia/Desktop/WORK/IndieCare-Antigravity-Starter-Pack/screenshots/component_verifications/09-all-services-mockup.png"
+  }
+]

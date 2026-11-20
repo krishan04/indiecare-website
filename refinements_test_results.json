@@ -1,0 +1,29 @@
+[
+  {
+    "test": "Desktop Navbar Solid Background (Zero Bleed)",
+    "status": "PASS",
+    "headerBg": "rgb(13, 33, 41)"
+  },
+  {
+    "test": "Homepage Insights Redesign (Desktop 1440px)",
+    "status": "PASS",
+    "cardsCount": 4
+  },
+  {
+    "test": "Homepage Insights Redesign (Mobile 390px)",
+    "status": "PASS"
+  },
+  {
+    "test": "Footer Callback Form on Mobile (iPhone 16 Pro Max 440px)",
+    "status": "PASS",
+    "metrics": {
+      "boxWidth": 402,
+      "gridTemplateColumns": "360px",
+      "h3Width": 360,
+      "h3Height": 57,
+      "formWidth": 360,
+      "btnWidth": 322,
+      "footerPaddingBottom": "36px"
+    }
+  }
+]

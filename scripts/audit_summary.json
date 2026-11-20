@@ -1,0 +1,547 @@
+{
+  "horizontalOverflow": [],
+  "croppedMedia": [],
+  "verticalSpacingIssues": [
+    {
+      "page": "animal-care-jobs-in-india-join-indiecare-ai-in-mumbai/index.html",
+      "viewport": "Mobile",
+      "items": [
+        {
+          "gap": 6764,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "animal-care-jobs-in-india-join-indiecare-ai-in-mumbai/index.html",
+      "viewport": "Desktop",
+      "items": [
+        {
+          "gap": 5077,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "be-a-street-dog-guardian/index.html",
+      "viewport": "Mobile",
+      "items": [
+        {
+          "gap": 1058,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "be-a-street-dog-guardian/index.html",
+      "viewport": "Desktop",
+      "items": [
+        {
+          "gap": 1318,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "building-a-stray-dog-friendly-city/index.html",
+      "viewport": "Mobile",
+      "items": [
+        {
+          "gap": 1493,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "building-a-stray-dog-friendly-city/index.html",
+      "viewport": "Desktop",
+      "items": [
+        {
+          "gap": 1648,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "help-injured-stray-dogs-with-just-one-click/index.html",
+      "viewport": "Mobile",
+      "items": [
+        {
+          "gap": 1820,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "help-injured-stray-dogs-with-just-one-click/index.html",
+      "viewport": "Desktop",
+      "items": [
+        {
+          "gap": 1661,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "how-does-indian-law-treat-stray-dogs/index.html",
+      "viewport": "Mobile",
+      "items": [
+        {
+          "gap": 6645,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "how-does-indian-law-treat-stray-dogs/index.html",
+      "viewport": "Desktop",
+      "items": [
+        {
+          "gap": 5101,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "how-does-indiecare-ai-conduct-animal-surveys/index.html",
+      "viewport": "Mobile",
+      "items": [
+        {
+          "gap": 6267,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "how-does-indiecare-ai-conduct-animal-surveys/index.html",
+      "viewport": "Desktop",
+      "items": [
+        {
+          "gap": 5060,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "how-does-indiecare-ai-tech-work-to-improve-animal-welfare/index.html",
+      "viewport": "Mobile",
+      "items": [
+        {
+          "gap": 5733,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "how-does-indiecare-ai-tech-work-to-improve-animal-welfare/index.html",
+      "viewport": "Desktop",
+      "items": [
+        {
+          "gap": 4440,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "how-does-the-government-animal-birth-control-program-work/index.html",
+      "viewport": "Mobile",
+      "items": [
+        {
+          "gap": 6526,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "how-does-the-government-animal-birth-control-program-work/index.html",
+      "viewport": "Desktop",
+      "items": [
+        {
+          "gap": 5134,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "how-indiecare-prevents-dog-human-conflicts/index.html",
+      "viewport": "Mobile",
+      "items": [
+        {
+          "gap": 1354,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "how-indiecare-prevents-dog-human-conflicts/index.html",
+      "viewport": "Desktop",
+      "items": [
+        {
+          "gap": 1600,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "how-to-report-an-aggressive-dog-in-just-a-few-steps/index.html",
+      "viewport": "Mobile",
+      "items": [
+        {
+          "gap": 1645,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "how-to-report-an-aggressive-dog-in-just-a-few-steps/index.html",
+      "viewport": "Desktop",
+      "items": [
+        {
+          "gap": 1819,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "indiecare-ai-on-the-cover-of-siliconindia-a-two-year-journey/index.html",
+      "viewport": "Mobile",
+      "items": [
+        {
+          "gap": 5597,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "indiecare-ai-on-the-cover-of-siliconindia-a-two-year-journey/index.html",
+      "viewport": "Desktop",
+      "items": [
+        {
+          "gap": 7315,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "one-health-one-deadline-indias-path-to-rabies-elimination/index.html",
+      "viewport": "Mobile",
+      "items": [
+        {
+          "gap": 5286,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "one-health-one-deadline-indias-path-to-rabies-elimination/index.html",
+      "viewport": "Desktop",
+      "items": [
+        {
+          "gap": 4186,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "responsible-feeding-for-street-dogs-how-to-feed-without-creating-chaos/index.html",
+      "viewport": "Mobile",
+      "items": [
+        {
+          "gap": 6224,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "responsible-feeding-for-street-dogs-how-to-feed-without-creating-chaos/index.html",
+      "viewport": "Desktop",
+      "items": [
+        {
+          "gap": 5420,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "see-malnourished-dog/index.html",
+      "viewport": "Mobile",
+      "items": [
+        {
+          "gap": 1462,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "see-malnourished-dog/index.html",
+      "viewport": "Desktop",
+      "items": [
+        {
+          "gap": 1693,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "stray-dog-vaccination-alerts/index.html",
+      "viewport": "Mobile",
+      "items": [
+        {
+          "gap": 1738,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "stray-dog-vaccination-alerts/index.html",
+      "viewport": "Desktop",
+      "items": [
+        {
+          "gap": 1979,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "stray-dogs-at-night-how-to-avoid-accidents/index.html",
+      "viewport": "Mobile",
+      "items": [
+        {
+          "gap": 9098,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "stray-dogs-at-night-how-to-avoid-accidents/index.html",
+      "viewport": "Desktop",
+      "items": [
+        {
+          "gap": 6550,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "stray-dogs-road-accidents-whats-the-solution/index.html",
+      "viewport": "Mobile",
+      "items": [
+        {
+          "gap": 1278,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "stray-dogs-road-accidents-whats-the-solution/index.html",
+      "viewport": "Desktop",
+      "items": [
+        {
+          "gap": 1508,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "summer-is-here-and-stray-dogs-are-suffering/index.html",
+      "viewport": "Mobile",
+      "items": [
+        {
+          "gap": 1478,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "summer-is-here-and-stray-dogs-are-suffering/index.html",
+      "viewport": "Desktop",
+      "items": [
+        {
+          "gap": 1709,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "that-limping-dog-you-saw-yesterday-its-still-waiting-for-help/index.html",
+      "viewport": "Mobile",
+      "items": [
+        {
+          "gap": 1886,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "that-limping-dog-you-saw-yesterday-its-still-waiting-for-help/index.html",
+      "viewport": "Desktop",
+      "items": [
+        {
+          "gap": 1981,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "the-biggest-myth-about-stray-dogs-in-india-and-what-science-says/index.html",
+      "viewport": "Mobile",
+      "items": [
+        {
+          "gap": 5873,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "the-biggest-myth-about-stray-dogs-in-india-and-what-science-says/index.html",
+      "viewport": "Desktop",
+      "items": [
+        {
+          "gap": 4670,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "what-are-the-major-causes-for-dog-and-human-conflict/index.html",
+      "viewport": "Mobile",
+      "items": [
+        {
+          "gap": 5748,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "what-are-the-major-causes-for-dog-and-human-conflict/index.html",
+      "viewport": "Desktop",
+      "items": [
+        {
+          "gap": 4449,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "what-is-the-concept-of-one-health/index.html",
+      "viewport": "Mobile",
+      "items": [
+        {
+          "gap": 5621,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "what-is-the-concept-of-one-health/index.html",
+      "viewport": "Desktop",
+      "items": [
+        {
+          "gap": 4275,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "why-choosing-the-right-food-for-strays-is-important/index.html",
+      "viewport": "Mobile",
+      "items": [
+        {
+          "gap": 1191,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "why-choosing-the-right-food-for-strays-is-important/index.html",
+      "viewport": "Desktop",
+      "items": [
+        {
+          "gap": 1432,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "why-every-dog-deserves-an-id/index.html",
+      "viewport": "Mobile",
+      "items": [
+        {
+          "gap": 1270,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "why-every-dog-deserves-an-id/index.html",
+      "viewport": "Desktop",
+      "items": [
+        {
+          "gap": 1498,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "why-every-indian-factory-needs-a-stray-dog-management-policy/index.html",
+      "viewport": "Mobile",
+      "items": [
+        {
+          "gap": 6622,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "why-every-indian-factory-needs-a-stray-dog-management-policy/index.html",
+      "viewport": "Desktop",
+      "items": [
+        {
+          "gap": 5109,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "why-is-the-stray-dog-population-increasing-indiecare-ai-solutions/index.html",
+      "viewport": "Mobile",
+      "items": [
+        {
+          "gap": 6108,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "why-is-the-stray-dog-population-increasing-indiecare-ai-solutions/index.html",
+      "viewport": "Desktop",
+      "items": [
+        {
+          "gap": 4746,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "why-stray-dog-sterilization-matters-in-india/index.html",
+      "viewport": "Mobile",
+      "items": [
+        {
+          "gap": 6246,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    },
+    {
+      "page": "why-stray-dog-sterilization-matters-in-india/index.html",
+      "viewport": "Desktop",
+      "items": [
+        {
+          "gap": 4797,
+          "between": "HEADER & SECTION"
+        }
+      ]
+    }
+  ],
+  "brokenImages": []
+}

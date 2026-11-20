@@ -1,0 +1,720 @@
+# INDIECARE AI — COMPLETE MULTI-PAGE WEBSITE REDESIGN & IMPLEMENTATION
+
+## ROLE
+
+Act as a senior UI/UX designer, creative director, frontend architect, and experienced full-stack developer.
+
+Redesign and implement the specified pages of the existing IndieCare AI website directly inside the existing codebase.
+
+Website: https://indiecare.ai/
+
+This is a production website redesign, not a collection of static design concepts. Inspect the existing codebase, understand the current website architecture, inspect the live pages and their content, and implement a cohesive, premium-quality redesign.
+
+**Do not stop after producing a plan, screenshots, or HTML prototypes. Complete the implementation and test it.**
+
+---
+
+# 1. PROJECT SCOPE
+
+Redesign the following pages and their associated detail-page templates.
+
+## A. Main pages
+
+1. About Us — https://indiecare.ai/about-us/
+2. All Services — https://indiecare.ai/all-services/
+3. Stakeholders — https://indiecare.ai/stakeholders/
+4. Careers — https://indiecare.ai/careers/
+5. Projects — https://indiecare.ai/projects/
+6. Media — https://indiecare.ai/media/
+7. Stray Dog Blog — https://indiecare.ai/stray-dog-blog/
+8. Newsletters — https://indiecare.ai/newsletters/
+
+## B. Service detail-page template
+
+Reference: https://indiecare.ai/stray-enumeration/
+
+Inspect the live website and identify every actual service detail URL. Create a reusable service-detail design and apply it to all existing service pages, not only the reference page.
+
+## C. Stakeholder detail-page template
+
+Reference: https://indiecare.ai/governments-corporations/
+
+Inspect the live website and identify every actual stakeholder detail URL. Create a reusable stakeholder-detail design and apply it to all existing stakeholder pages.
+
+## D. Individual blog article template
+
+Reference: https://indiecare.ai/why-choosing-the-right-food-for-strays-is-important/
+
+Create a reusable article detail-page template for all existing blog posts. It must support different titles, featured images, content lengths, headings, lists, quotes, and embedded media.
+
+---
+
+# 2. FIRST PHASE — CODEBASE AND WEBSITE AUDIT
+
+Before changing anything, inspect the complete project.
+
+Identify:
+- Frontend framework and version.
+- Backend framework, if present.
+- Routing architecture.
+- Existing components and layouts.
+- Styling system and design tokens.
+- Asset management.
+- Existing CMS or API integrations.
+- Existing forms and form submission mechanisms.
+- Existing animations and animation libraries.
+- SEO implementation.
+- Responsive behavior.
+- Existing page content and route structure.
+
+Inspect the live website pages listed above. For every page, record:
+- Actual page title and main heading.
+- Existing content sections.
+- Images and videos.
+- CTA buttons and internal links.
+- Forms and downloadable resources.
+- Page-specific functionality.
+
+Check actual URL resolution and redirects. Preserve canonical routes and intended navigation behavior.
+
+Rules:
+1. Do not assume every page uses the same layout.
+2. Do not assume the supplied reference URL is the only page in its category.
+3. Inspect actual routes before implementing templates.
+4. Do not remove existing functionality to simplify the redesign.
+5. Do not overwrite working functionality without understanding dependencies.
+6. Preserve the existing technology stack unless a change is genuinely necessary.
+7. Do not create a separate application alongside the existing application.
+
+Create a short implementation plan, then proceed without waiting for another approval.
+
+---
+
+# 3. DESIGN SYSTEM — FOLLOW THE EXISTING HOMEPAGE REDESIGN
+
+Use the attached `IndieCare-Homepage-Redesign-Reference.html` as the primary visual reference.
+
+The objective is to make every page feel like part of the same premium brand.
+
+## Brand colors
+
+Use these existing design tokens as the starting point:
+
+- Primary ink: #102831
+- Secondary ink: #1f2a4a
+- Primary teal: #168675
+- Secondary teal: #52a79a
+- Mint: #b0eadd
+- Pale green: #e6f4ee
+- Background: #f8faf7
+- White: #ffffff
+- Muted text: #52666a
+- Border: #d9e7df
+
+You may introduce carefully selected supporting shades when required for contrast, hierarchy, and visual depth. Do not randomly introduce unrelated bright colors.
+
+## Typography
+
+- Playfair Display for prominent headings and editorial titles.
+- DM Sans for body text, navigation, buttons, labels, and UI elements.
+
+Maintain a consistent typographic scale. Headings should feel editorial, confident, and premium.
+
+## Design language
+
+Use:
+- Large editorial typography.
+- Generous whitespace.
+- Strong visual hierarchy.
+- Rounded cards and containers.
+- Asymmetric image layouts.
+- Layered visual compositions.
+- Subtle gradients.
+- Soft shadows.
+- Organic shapes where appropriate.
+- Refined borders.
+- Carefully designed hover states.
+- Consistent button styling.
+
+Radius scale:
+- Small: 16px
+- Medium: 24px
+- Large: 32px
+
+Avoid making every section look like a grid of identical cards. Pages should have visual variety while retaining a consistent design language.
+
+---
+
+# 4. GLOBAL WEBSITE COMPONENTS
+
+Build or refine reusable global components.
+
+## Header
+- Correct IndieCare AI logo.
+- Logo clearly visible against its background.
+- Desktop and mobile navigation.
+- Responsive menu interaction.
+- Sticky header behavior.
+- Subtle transition when scrolling.
+- Clear active-page indication.
+- Consistent CTA button.
+- Accessible keyboard navigation.
+
+Ensure all navigation links point to actual existing routes.
+
+## Footer
+
+Create a consistent footer across all redesigned pages. Include existing company information, navigation links, service links, contact information, social links (if available), legal/policy links, and newsletter links (if applicable). Preserve actual contact information. Do not invent social profiles or contact details.
+
+## Reusable components
+
+Create reusable components where appropriate:
+- PageHero
+- Breadcrumbs
+- SectionHeading
+- CTASection
+- ServiceCard
+- StakeholderCard
+- ProjectCard
+- ArticleCard
+- NewsletterCard
+- ImageGallery
+- VideoGallery
+- FAQAccordion
+- ContactForm
+- NewsletterSignup
+- RelatedContent
+- PageFooter
+
+Use testimonials only if verified testimonials exist. Avoid unnecessary duplication.
+
+---
+
+# 5. PAGE-SPECIFIC DESIGN REQUIREMENTS
+
+## PAGE 1 — ABOUT US
+URL: `/about-us/`
+
+Design direction: premium editorial company storytelling.
+
+Suggested structure:
+1. Editorial hero.
+2. Company introduction.
+3. The problem IndieCare addresses.
+4. Mission and vision.
+5. Scientific and technology-driven approach.
+6. How the platform works.
+7. One Health approach.
+8. Compliance and regulatory alignment.
+9. Founding team.
+10. Institutional support and certifications.
+11. Sustainability and long-term impact.
+12. Contact CTA.
+
+Use large editorial headlines, asymmetric photography, team layouts, timeline/journey storytelling where supported, and subtle scroll animations.
+
+Preserve actual names, roles, descriptions, certificates, and institutional affiliations. Do not invent biographies or achievements.
+
+## PAGE 2 — ALL SERVICES
+URL: `/all-services/`
+
+Design direction: interactive service discovery.
+
+Use the actual services available on the website, including:
+- Scientific Enumeration / Survey
+- Tagging and Digital Profiling
+- Veterinary Care for Stray Dogs
+- Stray Vaccination
+- Dog Caregivers
+- NGOs
+- Stray Adoption
+- Stray Fostering
+- Community Outreach
+- Incidence Reporting
+
+Suggested structure:
+1. Strong services hero.
+2. Introductory explanation.
+3. Service category navigation or filters, if useful.
+4. Distinctive service cards.
+5. How services work together.
+6. Comprehensive program versus standalone service explanation.
+7. Contact CTA.
+
+Each service card needs a relevant image/visual, title, factual short description, clear CTA, and correct detail-page link. Use actual website assets where possible.
+
+## PAGE 3 — SERVICE DETAIL TEMPLATE
+Reference: `/stray-enumeration/`
+
+Create a reusable service-detail layout:
+1. Service-specific hero.
+2. Introduction and problem statement.
+3. What the service includes.
+4. How the process works.
+5. Technology and platform involvement.
+6. Benefits for relevant stakeholders.
+7. Relevant images or diagrams.
+8. Related services.
+9. FAQs, if supported by existing content.
+10. Inquiry CTA.
+
+For Scientific Enumeration / Survey, explain the actual process using verified content. Other service pages must use their own content, images, and descriptions. Do not copy enumeration content into unrelated services.
+
+## PAGE 4 — STAKEHOLDERS
+URL: `/stakeholders/`
+
+Design direction: audience-based solution discovery.
+
+Inspect actual stakeholder categories. Potential audiences include municipal corporations/local bodies, governments, corporates/industries, educational campuses/institutions, NGOs/animal shelters, dog caregivers, and other supported groups.
+
+Suggested structure:
+1. Stakeholder-focused hero.
+2. Introductory explanation.
+3. Audience-specific cards.
+4. Problems faced by each audience.
+5. Relevant IndieCare solutions.
+6. Platform and reporting benefits.
+7. Implementation approach.
+8. Inquiry CTA.
+
+Each card should link to the correct stakeholder detail page.
+
+## PAGE 5 — STAKEHOLDER DETAIL TEMPLATE
+Reference: `/governments-corporations/`
+
+Create a reusable stakeholder-specific landing page:
+1. Audience-specific hero.
+2. Challenges faced by this stakeholder.
+3. Why structured stray dog management matters.
+4. Relevant services.
+5. Implementation workflow.
+6. Digital platform capabilities.
+7. Reporting and transparency.
+8. Relevant case studies/projects.
+9. Contact CTA.
+
+For Government and Corporate pages, distinguish requirements and messaging where source content supports it. Do not merely duplicate the same content and change the heading. Use relevant images and real project evidence.
+
+## PAGE 6 — CAREERS
+URL: `/careers/`
+
+Design direction: modern, human, mission-driven recruitment.
+
+Suggested structure:
+1. Careers hero.
+2. Mission and purpose.
+3. Why work at IndieCare.
+4. Team and work culture.
+5. Actual open positions, if available.
+6. Role details and application CTA.
+7. General application/contact option.
+
+Do not invent job vacancies, employee testimonials, or company benefits. If there are no active vacancies, create a polished general-interest application section. Preserve existing application functionality.
+
+## PAGE 7 — PROJECTS
+URL: `/projects/`
+
+Design direction: visual case-study portfolio.
+
+Suggested structure:
+1. Project-focused hero.
+2. Project overview.
+3. Featured project layouts.
+4. Individual case-study sections.
+5. Implementation methodology.
+6. Geographic/operational context, where verified.
+7. Results and evidence, where available.
+8. Project gallery.
+9. Contact CTA.
+
+Use actual projects such as the Panvel Survey Project and IIT Guwahati Project where they exist in current content. Do not fabricate impact statistics, results, partner quotes, or success metrics. Prefer image-led case-study layouts over repetitive cards.
+
+## PAGE 8 — MEDIA
+URL: `/media/`
+
+Design direction: premium visual media gallery.
+
+Inspect existing media types. Possible sections include featured videos, press coverage, news mentions, events, certificates, photography, and media resources.
+
+Requirements:
+- Visually rich gallery.
+- Consistent image ratios.
+- Functional video playback.
+- Accessible image viewing.
+- Lightbox/modal where suitable.
+- Responsive grid or masonry-style layout.
+- Clear media categories if enough content exists.
+
+Use only existing content. Do not use placeholder media or broken external embeds.
+
+## PAGE 9 — STRAY DOG BLOG
+URL: `/stray-dog-blog/`
+
+Design direction: premium editorial magazine.
+
+Suggested structure:
+1. Editorial hero.
+2. Featured article.
+3. Category navigation.
+4. Latest articles.
+5. Article cards.
+6. Popular/related content only if data exists.
+7. Newsletter subscription.
+8. Existing pagination or load-more functionality.
+
+Article cards should include featured image, category, title, short excerpt, publication date, and read link. Preserve actual blog data and pagination.
+
+## PAGE 10 — NEWSLETTERS
+URL: `/newsletters/`
+
+Design direction: premium newsletter archive.
+
+Suggested structure:
+1. Newsletter-focused hero.
+2. Introductory copy.
+3. Featured newsletter.
+4. Archive grid.
+5. Newsletter issue cards.
+6. Download/read-online CTA.
+7. Subscription section if an existing mechanism is available.
+
+Use actual newsletter files and content. Ensure PDFs open/download correctly. Do not create fake newsletter issues.
+
+## PAGE 11 — BLOG ARTICLE DETAIL TEMPLATE
+Reference: `/why-choosing-the-right-food-for-strays-is-important/`
+
+Design direction: high-quality editorial reading experience.
+
+Suggested structure:
+1. Breadcrumb navigation.
+2. Article category.
+3. Large article title.
+4. Publication date and metadata.
+5. Featured image.
+6. Article introduction.
+7. Table of contents for longer articles.
+8. Main article content.
+9. Styled headings.
+10. Images and embedded media.
+11. Quotes/callouts where supported.
+12. Related articles.
+13. Newsletter CTA.
+14. Footer.
+
+Reading experience:
+- Comfortable line length.
+- Clear typography.
+- Strong heading hierarchy.
+- Generous vertical spacing.
+- Mobile-friendly image handling.
+- Sticky table of contents on desktop where appropriate.
+- Accessible reading progress indicator if implemented.
+
+Preserve actual article text. Do not rewrite factual claims or introduce unsupported veterinary advice. The template must accommodate short and long articles.
+
+---
+
+# 6. IMAGERY AND VIDEO
+
+Visual quality is a major priority.
+
+Use existing IndieCare website images and videos. Inspect existing assets and reuse relevant ones.
+
+Prioritise:
+- Real community dogs.
+- Field surveys.
+- Dog identification.
+- Veterinary care.
+- Vaccination.
+- Training sessions.
+- Project implementation.
+- Team photographs.
+- Actual platform screenshots.
+- Institutional logos and certificates.
+
+The attached homepage reference contains useful asset references, including the IndieCare AI logo, field-training videos, dog photography, platform interface visuals, partner/institution logos, and training-session thumbnails.
+
+Image rules:
+- Never stretch images.
+- Preserve aspect ratios.
+- Use object-fit appropriately.
+- Avoid low-resolution images when higher-quality versions exist.
+- Use meaningful alt text.
+- Lazy-load below-the-fold images.
+- Reserve image dimensions to prevent layout shifts.
+
+Video rules:
+- Preserve original aspect ratios.
+- Avoid cropping important subjects.
+- Provide usable playback controls.
+- Use appropriate poster images.
+- Do not autoplay videos with sound.
+- Ensure videos work on mobile.
+- Avoid loading every video immediately.
+
+Do not replace actual IndieCare imagery with random stock photos.
+
+---
+
+# 7. ANIMATION AND INTERACTION
+
+The website should feel modern, lively, and premium. Animations must support content rather than distract.
+
+Use appropriate effects:
+- Smooth scroll-based reveals.
+- Subtle image parallax.
+- Staggered card entrances.
+- Animated section transitions.
+- Text reveal effects.
+- Button hover transitions.
+- Image zoom on hover.
+- Floating visual elements.
+- Counters only for verified numerical data.
+- Interactive process diagrams.
+- Smooth accordion transitions.
+- Gallery transitions.
+- Subtle background motion.
+
+Use the existing animation library if available. Otherwise choose a lightweight solution appropriate to the stack.
+
+Requirements:
+1. Avoid excessive motion.
+2. Avoid delaying content visibility.
+3. Avoid scroll hijacking.
+4. Support `prefers-reduced-motion`.
+5. Ensure animations work on mobile.
+6. Avoid unnecessary JavaScript animation loops.
+7. Maintain smooth performance.
+8. Do not animate every element independently.
+
+The experience should feel polished, not overloaded.
+
+---
+
+# 8. RESPONSIVE DESIGN
+
+Test at:
+- 1440px desktop.
+- 1280px laptop.
+- 1024px tablet landscape.
+- 768px tablet portrait.
+- 390px mobile.
+- 360px small mobile.
+
+Check navigation, hero layouts, typography, images, videos, card grids, galleries, forms, tables, article reading width, and footer.
+
+Check for horizontal overflow. Do not merely shrink desktop layouts; design appropriate mobile compositions.
+
+---
+
+# 9. FUNCTIONALITY REQUIREMENTS
+
+All visible interactive elements must work.
+
+Verify:
+- Header navigation.
+- Mobile menu.
+- Breadcrumbs.
+- Service links.
+- Stakeholder links.
+- Article links.
+- Newsletter links.
+- CTA buttons.
+- Contact forms.
+- Application forms.
+- Newsletter subscriptions.
+- Gallery lightboxes.
+- Video playback.
+- Accordions.
+- Pagination.
+- Download links.
+
+Do not introduce fake functionality.
+
+If a form already submits to a backend or external service, preserve that integration. If the codebase does not support a form action, do not falsely display a success message. Clearly handle the missing integration and document it.
+
+---
+
+# 10. SEO AND ACCESSIBILITY
+
+For every page:
+- Unique title tag.
+- Unique meta description.
+- Correct canonical URL.
+- One primary H1.
+- Logical heading hierarchy.
+- Descriptive image alt text.
+- Open Graph metadata.
+- Appropriate structured data where justified.
+- Correct internal linking.
+- Crawlable navigation.
+- Correct indexability.
+- XML sitemap compatibility.
+
+For blog articles, use Article or BlogPosting structured data where appropriate. For organisation information, use Organisation structured data.
+
+Do not add fabricated ratings, reviews, or structured-data claims.
+
+Accessibility:
+- Semantic HTML.
+- Keyboard navigation.
+- Visible focus states.
+- Sufficient contrast.
+- Accessible buttons and forms.
+- Appropriate labels.
+- Meaningful alt text.
+- Reduced-motion support.
+- Accessible dialogs and accordions.
+
+---
+
+# 11. CODE QUALITY AND ARCHITECTURE
+
+Follow the existing project architecture.
+
+Create reusable components and templates. Avoid:
+- Duplicated page markup.
+- Huge monolithic components.
+- Unnecessary dependencies.
+- Unused CSS.
+- Dead code.
+- Hardcoded fake content.
+- Broken imports.
+- Unnecessary global styles.
+- Multiple competing design systems.
+
+Keep page-specific content separate from reusable presentation components.
+
+If the website uses a CMS, preserve its content model and existing integrations. If WordPress-based, work with the existing WordPress architecture rather than replacing it with an unrelated application.
+
+Do not migrate the entire platform simply to achieve the visual redesign.
+
+---
+
+# 12. IMPLEMENTATION ORDER
+
+### Phase 1 — Audit
+Inspect the codebase, live pages, assets, routes, and integrations. Identify all actual pages in each requested family.
+
+### Phase 2 — Design foundation
+Implement global color tokens, typography, spacing, buttons, cards, header, footer, responsive navigation, and animation utilities.
+
+### Phase 3 — Main pages
+Implement About Us, All Services, Stakeholders, Careers, Projects, Media, Stray Dog Blog, and Newsletters.
+
+### Phase 4 — Reusable detail templates
+Implement service detail, stakeholder detail, and blog article detail templates. Apply each template to every existing page in its family.
+
+### Phase 5 — Interactions and animations
+Implement and verify all interactions, transitions, and media behavior.
+
+### Phase 6 — Responsive refinement
+Test all requested viewport sizes and fix layout issues.
+
+### Phase 7 — SEO and accessibility
+Complete metadata, semantic structure, keyboard support, and accessibility checks.
+
+### Phase 8 — Full application testing
+Test every requested route and all interactive functionality.
+
+---
+
+# 13. TESTING REQUIREMENTS
+
+Do not mark the task complete merely because the development server starts.
+
+Run the project's existing:
+- Build.
+- Type checking.
+- Linting.
+- Unit tests.
+- Integration tests, if available.
+
+Use browser automation to inspect rendered pages. If Playwright or another browser automation framework is available, use it. Otherwise use the available browser automation capability.
+
+For every requested page:
+1. Open the route.
+2. Verify the page loads.
+3. Check for console errors.
+4. Check for failed network requests.
+5. Check for missing images.
+6. Check for missing videos.
+7. Check navigation.
+8. Check responsive layouts.
+9. Check horizontal overflow.
+10. Check primary CTAs.
+11. Check forms.
+12. Check animations.
+13. Check accessibility basics.
+
+Also test direct URL navigation, page refresh, browser back/forward, internal links between page families, mobile navigation, invalid routes, and loading/error states.
+
+Fix issues found during testing. Do not hide console errors or suppress meaningful failures to make tests pass.
+
+---
+
+# 14. STRICT DESIGN AND CONTENT RULES
+
+Mandatory:
+1. Preserve IndieCare's identity and brand colors.
+2. Preserve the existing logo and ensure it is clearly visible.
+3. Preserve real website content.
+4. Preserve existing images and videos.
+5. Do not fabricate company achievements.
+6. Do not fabricate employee testimonials.
+7. Do not fabricate project statistics.
+8. Do not fabricate customer logos.
+9. Do not fabricate job openings.
+10. Do not fabricate newsletter issues.
+11. Do not invent contact information.
+12. Do not create dead buttons.
+13. Do not leave placeholder text.
+14. Do not leave broken images.
+15. Do not redesign only the homepage.
+16. Do not implement only the three reference detail pages.
+17. Do not create disconnected static mockups instead of modifying the actual application.
+18. Do not break existing routes or integrations.
+
+When content or assets cannot be found, report the missing information instead of inventing it.
+
+---
+
+# 15. FINAL DELIVERABLES
+
+At completion, provide:
+
+## A. Implementation summary
+List every page implemented.
+
+## B. Reusable components
+List the shared components and templates created.
+
+## C. Changed files
+Provide a concise list of important files created or modified.
+
+## D. Functionality
+Explain which interactions and integrations were preserved or implemented.
+
+## E. Testing report
+Provide routes tested, viewports tested, build result, type-check result, lint result, browser automation result, console errors, failed network requests, and known limitations.
+
+## F. Outstanding issues
+List anything that could not be completed because of missing assets, backend integrations, content, or access restrictions.
+
+Do not claim a test passed unless it was actually executed.
+
+---
+
+# FINAL EXPECTATION
+
+The finished IndieCare AI website should feel like a premium, modern technology and animal-welfare brand.
+
+It should combine editorial storytelling, strong visual design, real-world photography, rich but controlled animations, clear service discovery, professional stakeholder experiences, credible project case studies, excellent article readability, and consistent responsive behavior.
+
+Every requested page should feel intentionally designed.
+
+The service, stakeholder, and blog detail pages should use reusable templates without looking like duplicated generic landing pages.
+
+**Inspect first. Design systematically. Implement the actual codebase. Test every route. Fix the issues. Then report completion.**
+
+Do not stop at the planning stage.

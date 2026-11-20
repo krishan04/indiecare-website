@@ -1,0 +1,28 @@
+# Node dependencies
+node_modules/
+package-lock.json
+
+# Screenshots (large test/verification images)
+screenshots/
+
+# Root-level test & scratch PNGs
+crop_*.png
+scratch_*.png
+verify_*.png
+test_*.png
+test_readjust_*.png
+user_desktop_header_crop.png
+user_mobile_full.png
+
+# Backup files (old HTML/CSS snapshots)
+*.backup_*
+
+# macOS
+.DS_Store
+
+# Cloudflare Wrangler dev cache
+.wrangler/
+
+# Miscellaneous test/scratch HTML
+mobile_review_dashboard.html
+logo_options_preview.html
